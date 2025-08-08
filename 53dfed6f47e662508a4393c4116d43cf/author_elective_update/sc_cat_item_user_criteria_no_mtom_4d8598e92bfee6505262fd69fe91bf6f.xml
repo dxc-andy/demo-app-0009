@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_no_mtom">
+    <sc_cat_item_user_criteria_no_mtom action="DELETE">
+        <sc_cat_item display_value="">458558e92bfee6505262fd69fe91bfa7</sc_cat_item>
+        <sys_class_name>sc_cat_item_user_criteria_no_mtom</sys_class_name>
+        <sys_created_by>keima.suzuki@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-17 07:07:32</sys_created_on>
+        <sys_id>4d8598e92bfee6505262fd69fe91bf6f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>問い合わせ申請フォーム.SNC External</sys_name>
+        <sys_package display_value="app 0009" source="x_thl_app_0009">53dfed6f47e662508a4393c4116d43cf</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</sys_scope>
+        <sys_update_name>sc_cat_item_user_criteria_no_mtom_4d8598e92bfee6505262fd69fe91bf6f</sys_update_name>
+        <sys_updated_by>keima.suzuki@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-17 07:07:32</sys_updated_on>
+        <user_criteria display_value="SNC External">66c1b50e730333009508738234f6a7c9</user_criteria>
+    </sc_cat_item_user_criteria_no_mtom>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</application>
+        <file_path/>
+        <instance_id>7b7382a6eb0fca145a2dfceacad0cdd5</instance_id>
+        <instance_name>persoldev3</instance_name>
+        <name>sc_cat_item_user_criteria_no_mtom_4d8598e92bfee6505262fd69fe91bf6f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_no_mtom"><sc_cat_item_user_criteria_no_mtom action="INSERT_OR_UPDATE"><sc_cat_item display_value="">458558e92bfee6505262fd69fe91bfa7</sc_cat_item><sys_class_name>sc_cat_item_user_criteria_no_mtom</sys_class_name><sys_created_by>keima.suzuki@grcore.com</sys_created_by><sys_created_on>2025-07-17 07:07:32</sys_created_on><sys_id>4d8598e92bfee6505262fd69fe91bf6f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>問い合わせ申請フォーム.SNC External</sys_name><sys_package display_value="app 0009" source="x_thl_app_0009">53dfed6f47e662508a4393c4116d43cf</sys_package><sys_policy/><sys_scope display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</sys_scope><sys_update_name>sc_cat_item_user_criteria_no_mtom_4d8598e92bfee6505262fd69fe91bf6f</sys_update_name><sys_updated_by>keima.suzuki@grcore.com</sys_updated_by><sys_updated_on>2025-07-17 07:07:32</sys_updated_on><user_criteria display_value="SNC External">66c1b50e730333009508738234f6a7c9</user_criteria></sc_cat_item_user_criteria_no_mtom></record_update>]]></payload>
+        <payload_hash>1140015748</payload_hash>
+        <record_name>問い合わせ申請フォーム.SNC External</record_name>
+        <reverted_from/>
+        <source>de2754212b1222105262fd69fe91bfb9</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2025-06-22 10:43:20</sys_created_on>
+        <sys_id>e30a19352b326a505262fd69fe91bf7d</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>197973c49400000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>Catalog Item Not Available for</type>
+        <update_guid>a30a193501326a5017ef7a387e71f57d</update_guid>
+        <update_guid_history>a30a193501326a5017ef7a387e71f57d:1140015748</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">eb0a19352b326a505262fd69fe91bf7d</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>keima.suzuki@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-18 06:45:29</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_user_criteria_no_mtom">sc_cat_item_user_criteria_no_mtom</sys_db_object>
+        <sys_id>2792c838528f4ba48f40bf66abed7210</sys_id>
+        <sys_metadata>4d8598e92bfee6505262fd69fe91bf6f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>問い合わせ申請フォーム.SNC External</sys_name>
+        <sys_package display_value="app 0009" source="x_thl_app_0009">53dfed6f47e662508a4393c4116d43cf</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</sys_scope>
+        <sys_scope_delete display_value="">396a57cbec904e98b672a9669f1f0290</sys_scope_delete>
+        <sys_update_name>sc_cat_item_user_criteria_no_mtom_4d8598e92bfee6505262fd69fe91bf6f</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_user_criteria_no_mtom_4d8598e92bfee6505262fd69fe91bf6f">e30a19352b326a505262fd69fe91bf7d</sys_update_version>
+        <sys_updated_by>keima.suzuki@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-18 06:45:29</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

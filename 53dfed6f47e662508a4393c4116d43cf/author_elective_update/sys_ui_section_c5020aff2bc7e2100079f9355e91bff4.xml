@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="" section_id="c5020aff2bc7e2100079f9355e91bff4" sys_domain="global" table="x_thl_app_0009_certificate_app_0009" version="3" view="">
+        <sys_ui_section action="DELETE">
+            <caption/>
+            <header>false</header>
+            <name>x_thl_app_0009_certificate_app_0009</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>keima.suzuki@grcore.com</sys_created_by>
+            <sys_created_on>2025-08-06 01:03:37</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c5020aff2bc7e2100079f9355e91bff4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_thl_app_0009_certificate_app_0009</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="app 0009" source="x_thl_app_0009">53dfed6f47e662508a4393c4116d43cf</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</sys_scope>
+            <sys_update_name>sys_ui_section_c5020aff2bc7e2100079f9355e91bff4</sys_update_name>
+            <sys_updated_by>keima.suzuki@grcore.com</sys_updated_by>
+            <sys_updated_on>2025-08-06 01:03:37</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</application>
+        <file_path/>
+        <instance_id>63cdb99033326e147c42c7bb9d5c7bc9</instance_id>
+        <instance_name>persoldev5</instance_name>
+        <name>sys_ui_section_c5020aff2bc7e2100079f9355e91bff4</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="c5020aff2bc7e2100079f9355e91bff4" sys_domain="global" table="x_thl_app_0009_certificate_app_0009" version="3" view=""><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>x_thl_app_0009_certificate_app_0009</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>keima.suzuki@grcore.com</sys_created_by><sys_created_on>2025-08-06 01:03:37</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>c5020aff2bc7e2100079f9355e91bff4</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_thl_app_0009_certificate_app_0009</sys_name><sys_overrides/><sys_package display_value="app 0009" source="x_thl_app_0009">53dfed6f47e662508a4393c4116d43cf</sys_package><sys_policy/><sys_scope display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</sys_scope><sys_update_name>sys_ui_section_c5020aff2bc7e2100079f9355e91bff4</sys_update_name><sys_updated_by>keima.suzuki@grcore.com</sys_updated_by><sys_updated_on>2025-08-06 01:03:37</sys_updated_on><sys_user/><title>true</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>-402462623</payload_hash>
+        <record_name>謄本申請</record_name>
+        <reverted_from/>
+        <source>dbdfed6f47e662508a4393c4116d43d0</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>keima.suzuki@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 01:03:37</sys_created_on>
+        <sys_id>49020aff2bc7e2100079f9355e91bff6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1987ce7b7e70000001</sys_recorded_at>
+        <sys_updated_by>keima.suzuki@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 01:03:37</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>09020affdbc7e2106d80cf3d050d33f6</update_guid>
+        <update_guid_history>09020affdbc7e2106d80cf3d050d33f6:-402462623</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>keima.suzuki@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 01:08:40</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>5b24999ee97b421ca36ca7f65ac98031</sys_id>
+        <sys_metadata>c5020aff2bc7e2100079f9355e91bff4</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_thl_app_0009_certificate_app_0009</sys_name>
+        <sys_package display_value="app 0009" source="x_thl_app_0009">53dfed6f47e662508a4393c4116d43cf</sys_package>
+        <sys_parent display_value="">ac0242732b0be2100079f9355e91bf31</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</sys_scope>
+        <sys_scope_delete display_value="">396a57cbec904e98b672a9669f1f0290</sys_scope_delete>
+        <sys_update_name>sys_ui_section_c5020aff2bc7e2100079f9355e91bff4</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_c5020aff2bc7e2100079f9355e91bff4">49020aff2bc7e2100079f9355e91bff6</sys_update_version>
+        <sys_updated_by>keima.suzuki@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 01:08:40</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>100</order>
+        <published_ref/>
+        <question display_value="申請会社１">097197b32b0fe2100079f9355e91bf7f</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>keima.suzuki@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 06:54:06</sys_created_on>
+        <sys_id>c3321bf32b0fe2100079f9355e91bf09</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>パーソルキャリア</sys_name>
+        <sys_package display_value="app 0009" source="x_thl_app_0009">53dfed6f47e662508a4393c4116d43cf</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</sys_scope>
+        <sys_update_name>question_choice_c3321bf32b0fe2100079f9355e91bf09</sys_update_name>
+        <sys_updated_by>keima.suzuki@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 06:54:06</sys_updated_on>
+        <text>パーソルキャリア</text>
+        <value>パーソルキャリア</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=c3321bf32b0fe2100079f9355e91bf09"/>
+</record_update>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_dictionary action="DELETE" element="u_inquiry_response" table="x_thl_app_0009_demo_request">
+        <active>true</active>
+        <array>false</array>
+        <attributes/>
+        <audit>false</audit>
+        <calculation/>
+        <choice>0</choice>
+        <choice_field/>
+        <choice_table/>
+        <column_label>問い合わせ回答</column_label>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>u_inquiry_response</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <internal_type display_value="String">string</internal_type>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <name>x_thl_app_0009_demo_request</name>
+        <next_element/>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_dictionary</sys_class_name>
+        <sys_created_by>keima.suzuki@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-18 04:25:33</sys_created_on>
+        <sys_id>fd0a7c392bbe2a505262fd69fe91bf9f</sys_id>
+        <sys_name>問い合わせ回答</sys_name>
+        <sys_package display_value="app 0009" source="x_thl_app_0009">53dfed6f47e662508a4393c4116d43cf</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</sys_scope>
+        <sys_update_name>sys_dictionary_x_thl_app_0009_demo_request_u_inquiry_response</sys_update_name>
+        <sys_updated_by>keima.suzuki@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-18 04:25:34</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_dictionary>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</application>
+        <file_path/>
+        <instance_id>7b7382a6eb0fca145a2dfceacad0cdd5</instance_id>
+        <instance_name>persoldev3</instance_name>
+        <name>sys_dictionary_x_thl_app_0009_demo_request_u_inquiry_response</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_inquiry_response" table="x_thl_app_0009_demo_request"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>問い合わせ回答</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_inquiry_response</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>4000</max_length><name>x_thl_app_0009_demo_request</name><next_element/><primary>false</primary><read_only>false</read_only><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>keima.suzuki@grcore.com</sys_created_by><sys_created_on>2025-07-18 04:25:33</sys_created_on><sys_id>fd0a7c392bbe2a505262fd69fe91bf9f</sys_id><sys_name>問い合わせ回答</sys_name><sys_package display_value="app 0009" source="x_thl_app_0009">53dfed6f47e662508a4393c4116d43cf</sys_package><sys_policy/><sys_scope display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</sys_scope><sys_update_name>sys_dictionary_x_thl_app_0009_demo_request_u_inquiry_response</sys_update_name><sys_updated_by>keima.suzuki@grcore.com</sys_updated_by><sys_updated_on>2025-07-18 04:25:34</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+        <payload_hash>-1513949762</payload_hash>
+        <record_name>Demo Request.問い合わせ回答</record_name>
+        <reverted_from/>
+        <source>dbdfed6f47e662508a4393c4116d43d0</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>keima.suzuki@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-18 04:25:34</sys_created_on>
+        <sys_id>8a0a7c392bbe2a505262fd69fe91bff3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1981bc7c8850000001</sys_recorded_at>
+        <sys_updated_by>keima.suzuki@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-18 04:25:34</sys_updated_on>
+        <type>Dictionary</type>
+        <update_guid>c60a7c3969be2a509b835900b59f2ff3</update_guid>
+        <update_guid_history>c60a7c3969be2a509b835900b59f2ff3:-1513949762,420a7c396ebe2a508c914e395722c9bd:-1366392351</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>keima.suzuki@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 01:29:06</sys_created_on>
+        <sys_db_object display_value="" name="sys_dictionary">sys_dictionary</sys_db_object>
+        <sys_id>09898f25d0b04240855014cf3611ad09</sys_id>
+        <sys_metadata>fd0a7c392bbe2a505262fd69fe91bf9f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>問い合わせ回答</sys_name>
+        <sys_package display_value="app 0009" source="x_thl_app_0009">53dfed6f47e662508a4393c4116d43cf</sys_package>
+        <sys_parent display_value="Demo Request">6600b1af47e662508a4393c4116d436f</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</sys_scope>
+        <sys_scope_delete display_value="">396a57cbec904e98b672a9669f1f0290</sys_scope_delete>
+        <sys_update_name>sys_dictionary_x_thl_app_0009_demo_request_u_inquiry_response</sys_update_name>
+        <sys_update_version display_value="sys_dictionary_x_thl_app_0009_demo_request_u_inquiry_response">8a0a7c392bbe2a505262fd69fe91bff3</sys_update_version>
+        <sys_updated_by>keima.suzuki@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 01:29:06</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

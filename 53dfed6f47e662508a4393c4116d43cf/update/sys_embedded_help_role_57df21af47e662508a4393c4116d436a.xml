@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_thl_app_0009.admin" name="x_thl_app_0009.admin">93df21af47e662508a4393c4116d4369</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>andi.shan@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-11 08:34:26</sys_created_on>
+        <sys_id>57df21af47e662508a4393c4116d436a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>93df21af47e662508a4393c4116d4369</sys_name>
+        <sys_package display_value="app 0009" source="x_thl_app_0009">53dfed6f47e662508a4393c4116d43cf</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</sys_scope>
+        <sys_update_name>sys_embedded_help_role_57df21af47e662508a4393c4116d436a</sys_update_name>
+        <sys_updated_by>andi.shan@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-11 08:34:26</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="application_content_4_choice" table="x_thl_app_0009_certificate_variables_mock0009" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>application_content_4_choice</element>
+            <name>x_thl_app_0009_certificate_variables_mock0009</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>keima.suzuki@grcore.com</sys_created_by>
+            <sys_created_on>2025-08-06 04:02:53</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>application_content_4_choice</sys_name>
+            <sys_package display_value="app 0009" source="x_thl_app_0009">53dfed6f47e662508a4393c4116d43cf</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</sys_scope>
+            <sys_update_name>sys_choice_x_thl_app_0009_certificate_variables_mock0009_application_content_4_choice</sys_update_name>
+            <sys_updated_by>keima.suzuki@grcore.com</sys_updated_by>
+            <sys_updated_on>2025-08-06 04:02:53</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>application_content_4_choice</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>現在事項（原本）</label>
+            <language>en</language>
+            <name>x_thl_app_0009_certificate_variables_mock0009</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>keima.suzuki@grcore.com</sys_created_by>
+            <sys_created_on>2025-08-06 04:02:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>keima.suzuki@grcore.com</sys_updated_by>
+            <sys_updated_on>2025-08-06 04:02:53</sys_updated_on>
+            <value>1</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>application_content_4_choice</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>現在事項（コピー）</label>
+            <language>en</language>
+            <name>x_thl_app_0009_certificate_variables_mock0009</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>keima.suzuki@grcore.com</sys_created_by>
+            <sys_created_on>2025-08-06 04:02:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>keima.suzuki@grcore.com</sys_updated_by>
+            <sys_updated_on>2025-08-06 04:02:53</sys_updated_on>
+            <value>2</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>application_content_4_choice</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>履歴事項（原本）</label>
+            <language>en</language>
+            <name>x_thl_app_0009_certificate_variables_mock0009</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>keima.suzuki@grcore.com</sys_created_by>
+            <sys_created_on>2025-08-06 04:02:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>keima.suzuki@grcore.com</sys_updated_by>
+            <sys_updated_on>2025-08-06 04:02:53</sys_updated_on>
+            <value>3</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>application_content_4_choice</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>履歴事項（コピー）</label>
+            <language>en</language>
+            <name>x_thl_app_0009_certificate_variables_mock0009</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>keima.suzuki@grcore.com</sys_created_by>
+            <sys_created_on>2025-08-06 04:02:53</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>keima.suzuki@grcore.com</sys_updated_by>
+            <sys_updated_on>2025-08-06 04:02:53</sys_updated_on>
+            <value>4</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

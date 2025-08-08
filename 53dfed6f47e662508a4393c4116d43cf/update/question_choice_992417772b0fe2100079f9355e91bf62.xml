@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>200</order>
+        <published_ref/>
+        <question display_value="申請内容１">c5c3db372b0fe2100079f9355e91bfd5</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>keima.suzuki@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 07:02:27</sys_created_on>
+        <sys_id>992417772b0fe2100079f9355e91bf62</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>現在事項（コピー）</sys_name>
+        <sys_package display_value="app 0009" source="x_thl_app_0009">53dfed6f47e662508a4393c4116d43cf</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</sys_scope>
+        <sys_update_name>question_choice_992417772b0fe2100079f9355e91bf62</sys_update_name>
+        <sys_updated_by>keima.suzuki@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 07:02:27</sys_updated_on>
+        <text>現在事項（コピー）</text>
+        <value>現在事項（コピー）</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=992417772b0fe2100079f9355e91bf62"/>
+</record_update>

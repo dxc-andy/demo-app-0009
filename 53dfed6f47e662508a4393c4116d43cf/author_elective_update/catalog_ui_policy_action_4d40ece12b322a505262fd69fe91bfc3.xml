@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="DELETE">
+        <catalog_item display_value="問い合わせ申請フォーム">458558e92bfee6505262fd69fe91bfa7</catalog_item>
+        <catalog_variable>IO:ad4b9ced2bfee6505262fd69fe91bf15</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>false</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>false</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>keima.suzuki@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-17 07:54:31</sys_created_on>
+        <sys_id>4d40ece12b322a505262fd69fe91bfc3</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>demo_03</sys_name>
+        <sys_package display_value="app 0009" source="x_thl_app_0009">53dfed6f47e662508a4393c4116d43cf</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_4d40ece12b322a505262fd69fe91bfc3</sys_update_name>
+        <sys_updated_by>keima.suzuki@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-17 07:55:17</sys_updated_on>
+        <table/>
+        <ui_policy display_value="問い合わせ申請フォーム UI Policy">28302ce12b322a505262fd69fe91bf69</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>demo_03</variable>
+        <variable_set/>
+        <visible>false</visible>
+    </catalog_ui_policy_action>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</application>
+        <file_path/>
+        <instance_id>7b7382a6eb0fca145a2dfceacad0cdd5</instance_id>
+        <instance_name>persoldev3</instance_name>
+        <name>catalog_ui_policy_action_4d40ece12b322a505262fd69fe91bfc3</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action"><catalog_ui_policy_action action="INSERT_OR_UPDATE"><catalog_item display_value="問い合わせ申請フォーム">458558e92bfee6505262fd69fe91bfa7</catalog_item><catalog_variable>IO:ad4b9ced2bfee6505262fd69fe91bf15</catalog_variable><cleared>false</cleared><disabled>false</disabled><field/><field_message/><field_message_type>none</field_message_type><mandatory>false</mandatory><order>100</order><sys_class_name>catalog_ui_policy_action</sys_class_name><sys_created_by>keima.suzuki@grcore.com</sys_created_by><sys_created_on>2025-07-17 07:54:31</sys_created_on><sys_id>4d40ece12b322a505262fd69fe91bfc3</sys_id><sys_mod_count>1</sys_mod_count><sys_name>demo_03</sys_name><sys_package display_value="app 0009" source="x_thl_app_0009">53dfed6f47e662508a4393c4116d43cf</sys_package><sys_policy/><sys_scope display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</sys_scope><sys_update_name>catalog_ui_policy_action_4d40ece12b322a505262fd69fe91bfc3</sys_update_name><sys_updated_by>keima.suzuki@grcore.com</sys_updated_by><sys_updated_on>2025-07-17 07:55:17</sys_updated_on><table/><ui_policy display_value="問い合わせ申請フォーム UI Policy">28302ce12b322a505262fd69fe91bf69</ui_policy><value/><value_action>ignore</value_action><variable>demo_03</variable><variable_set/><visible>false</visible></catalog_ui_policy_action></record_update>]]></payload>
+        <payload_hash>-1757750745</payload_hash>
+        <record_name>demo_03</record_name>
+        <reverted_from/>
+        <source>dbdfed6f47e662508a4393c4116d43d0</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>keima.suzuki@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-17 07:55:17</sys_created_on>
+        <sys_id>687060252b322a505262fd69fe91bfbb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19817616d4b0000001</sys_recorded_at>
+        <sys_updated_by>keima.suzuki@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-17 07:55:17</sys_updated_on>
+        <type>Catalog UI Policy Action</type>
+        <update_guid>d0706025aa322a509560b82f4081ebbb</update_guid>
+        <update_guid_history>d0706025aa322a509560b82f4081ebbb:-1757750745,0140ece1ff322a50865da32ed5d2fac8:-2057103656</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">387368a52b322a505262fd69fe91bf04</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>keima.suzuki@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-17 08:08:25</sys_created_on>
+        <sys_db_object display_value="" name="catalog_ui_policy_action">catalog_ui_policy_action</sys_db_object>
+        <sys_id>47ef8076c96b49b78f9a2aeb24e00811</sys_id>
+        <sys_metadata>4d40ece12b322a505262fd69fe91bfc3</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>demo_03</sys_name>
+        <sys_package display_value="app 0009" source="x_thl_app_0009">53dfed6f47e662508a4393c4116d43cf</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="app 0009">53dfed6f47e662508a4393c4116d43cf</sys_scope>
+        <sys_scope_delete display_value="">396a57cbec904e98b672a9669f1f0290</sys_scope_delete>
+        <sys_update_name>catalog_ui_policy_action_4d40ece12b322a505262fd69fe91bfc3</sys_update_name>
+        <sys_update_version display_value="catalog_ui_policy_action_4d40ece12b322a505262fd69fe91bfc3">687060252b322a505262fd69fe91bfbb</sys_update_version>
+        <sys_updated_by>keima.suzuki@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:08:25</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
